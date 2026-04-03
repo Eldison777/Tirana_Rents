@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TiranaRooms offers curated rental spaces in Tirana with a refined, design-led browsing experience.">
+    <title>TiranaRooms | Architectural Living</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital@1&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <nav class="container">
+        <a href="#" class="logo">TIRANA<span>ROOMS</span></a>
+        <div class="nav-links">
+            <a href="#listings">Listings</a>
+            <a href="#neighborhoods">Neighborhoods</a>
+            <a href="#journal">Journal</a>
+        </div>
+        <button class="btn" type="button" data-open-modal>List Property</button>
+    </nav>
+
+    <header class="hero container">
+        <div class="hero-title-wrap reveal">
+            <h1 class="display-text">Find Your <span class="italic-accent">space</span></h1>
+            <h1 class="display-text">In Tirana</h1>
+        </div>
+
+        <div class="hero-grid reveal reveal-delay-1">
+            <div class="hero-img">
+                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Modern interior in Tirana">
+            </div>
+            <div class="hero-meta">
+                <p class="hero-desc">Curated short and long-term living spaces characterized by exceptional design and central locations across Albania's capital.</p>
+            </div>
+        </div>
+
+        <form class="search-strip reveal reveal-delay-2" id="search-form">
+            <label class="sr-only" for="area">Area</label>
+            <select id="area" name="area">
+                <option value="">Explore All Areas</option>
+                <option value="blloku">Blloku District</option>
+                <option value="myslym">Myslym Shyri</option>
+                <option value="kombinat">Kombinat</option>
+                <option value="sauk">Sauk Lake</option>
+                <option value="kavajes">Rruga e Kavajes</option>
+            </select>
+            <label class="sr-only" for="budget">Maximum Monthly Budget</label>
+            <input id="budget" name="budget" type="number" min="0" step="10" placeholder="Max Budget (EUR / MO)">
+            <button type="submit">Search</button>
+        </form>
+    </header>
+
+    <div class="marquee marquee-section border-b border-t">
+        <div class="marquee-content">
+            Furnished Spaces <span>&#10022;</span> No Hidden Fees <span>&#10022;</span> Curated Design <span>&#10022;</span> Prime Locations <span>&#10022;</span> Flexible Leases <span>&#10022;</span> Furnished Spaces <span>&#10022;</span> No Hidden Fees <span>&#10022;</span> Curated Design <span>&#10022;</span> Prime Locations <span>&#10022;</span> Flexible Leases <span>&#10022;</span>
+        </div>
+    </div>
+
+    <section class="container" id="listings">
+        <div class="section-header reveal">
+            <h2 class="display-text section-title">Curated <br><span class="italic-accent">listings</span></h2>
+            <a href="#listings" class="btn btn-accent" id="reset-filters">View All Directory</a>
+        </div>
+
+        <div class="listings-grid reveal" id="listing-grid">
+            <article class="card" data-area="blloku" data-price="450" data-open-modal tabindex="0" role="button" aria-label="Open inquiry for The Blloku Penthouse">
+                <div class="card-tag accent">Featured</div>
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Blloku Penthouse">
+                </div>
+                <div class="card-info">
+                    <div class="card-header">
+                        <h3 class="card-title">The Blloku Penthouse</h3>
+                        <div class="card-price">EUR 450 <span>/ mo</span></div>
+                    </div>
+                    <div class="card-footer">
+                        <span>01 Bed</span>
+                        <span>01 Bath</span>
+                        <span>Balcony</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-area="myslym" data-price="280" data-open-modal tabindex="0" role="button" aria-label="Open inquiry for Myslym Shyri Studio">
+                <div class="card-tag">New</div>
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1502672260266-1c1de2d9d0cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Myslym Shyri Studio">
+                </div>
+                <div class="card-info">
+                    <div class="card-header">
+                        <h3 class="card-title">Myslym Shyri Studio</h3>
+                        <div class="card-price">EUR 280 <span>/ mo</span></div>
+                    </div>
+                    <div class="card-footer">
+                        <span>Studio</span>
+                        <span>Shared</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-area="sauk" data-price="350" data-open-modal tabindex="0" role="button" aria-label="Open inquiry for Sauk Lakeview">
+                <div class="card-tag">Available</div>
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sauk Lakeview apartment">
+                </div>
+                <div class="card-info">
+                    <div class="card-header">
+                        <h3 class="card-title">Sauk Lakeview</h3>
+                        <div class="card-price">EUR 350 <span>/ mo</span></div>
+                    </div>
+                    <div class="card-footer">
+                        <span>02 Bed</span>
+                        <span>Parking</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-area="kavajes" data-price="400" data-open-modal tabindex="0" role="button" aria-label="Open inquiry for Kavajes Brick Loft">
+                <div class="card-tag">Available</div>
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Brick loft on Rruga e Kavajes">
+                </div>
+                <div class="card-info">
+                    <div class="card-header">
+                        <h3 class="card-title">Kavajes Brick Loft</h3>
+                        <div class="card-price">EUR 400 <span>/ mo</span></div>
+                    </div>
+                    <div class="card-footer">
+                        <span>01 Bed</span>
+                        <span>A/C</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-area="kombinat" data-price="220" data-open-modal tabindex="0" role="button" aria-label="Open inquiry for Kombinat Modern">
+                <div class="card-tag accent">Rare Find</div>
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern apartment in Kombinat">
+                </div>
+                <div class="card-info">
+                    <div class="card-header">
+                        <h3 class="card-title">Kombinat Modern</h3>
+                        <div class="card-price">EUR 220 <span>/ mo</span></div>
+                    </div>
+                    <div class="card-footer">
+                        <span>Studio</span>
+                        <span>Wifi Inc.</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>No properties match the selected area and budget.</p>
+    </section>
+
+    <section class="neighborhoods container" id="neighborhoods">
+        <div class="section-header reveal">
+            <h2 class="display-text section-title">The <span class="italic-accent">districts</span></h2>
+        </div>
+
+        <div class="neigh-layout reveal">
+            <div class="neigh-list">
+                <button class="neigh-item active" type="button" data-img="img-blloku">
+                    <span class="neigh-name display-text">Blloku</span>
+                    <span class="neigh-meta">32 Properties</span>
+                </button>
+
+                <button class="neigh-item" type="button" data-img="img-myslym">
+                    <span class="neigh-name display-text">Myslym Shyri</span>
+                    <span class="neigh-meta">18 Properties</span>
+                </button>
+
+                <button class="neigh-item" type="button" data-img="img-sauk">
+                    <span class="neigh-name display-text">Sauk Lake</span>
+                    <span class="neigh-meta">14 Properties</span>
+                </button>
+
+                <button class="neigh-item" type="button" data-img="img-kombinat">
+                    <span class="neigh-name display-text">Kombinat</span>
+                    <span class="neigh-meta">27 Properties</span>
+                </button>
+            </div>
+
+            <div class="neigh-preview">
+                <img id="img-blloku" class="neigh-img active" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Blloku">
+                <img id="img-myslym" class="neigh-img" src="https://images.unsplash.com/photo-1449844908441-8829872d2607?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Myslym Shyri">
+                <img id="img-sauk" class="neigh-img" src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Sauk Lake">
+                <img id="img-kombinat" class="neigh-img" src="https://images.unsplash.com/photo-1518398046578-8cca57782e17?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Kombinat">
+            </div>
+        </div>
+    </section>
+
+    <section class="journal container" id="journal">
+        <div class="section-header reveal">
+            <h2 class="display-text section-title">City <span class="italic-accent">journal</span></h2>
+        </div>
+
+        <div class="journal-grid reveal">
+            <article class="journal-card">
+                <span class="journal-tag">Guide</span>
+                <h3>Where To Rent First In Tirana</h3>
+                <p>Blloku suits central living, Myslym Shyri balances pace and access, while Sauk opens up quieter views.</p>
+            </article>
+            <article class="journal-card">
+                <span class="journal-tag">Advice</span>
+                <h3>What A Good Monthly Budget Looks Like</h3>
+                <p>Studios start at the lower end of the market, while premium one-bedroom homes in prime areas sit higher.</p>
+            </article>
+            <article class="journal-card">
+                <span class="journal-tag">Living</span>
+                <h3>Design-Forward Spaces Are In Demand</h3>
+                <p>Bright interiors, efficient layouts, and walkable neighborhoods continue to dominate renter demand.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-huge">TIRANA</div>
+
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <p class="footer-intro">Redefining the rental experience in Albania's capital with a curated selection of architectural living spaces.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#listings">All Properties</a></li>
+                        <li><a href="#neighborhoods">Districts</a></li>
+                        <li><button class="footer-link-button" type="button" data-open-modal>List a Space</button></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="mailto:hello@tiranarooms.com">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 TIRANAROOMS</span>
+                <span>Designed In Albania</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="modal" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal-header">
+                <h3 class="display-text" id="modal-title">Inquire</h3>
+                <button class="modal-close" type="button" aria-label="Close inquiry modal" data-close-modal>&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="inquiry-form">
+                    <div class="form-group">
+                        <label class="sr-only" for="full-name">Full Name</label>
+                        <input id="full-name" name="fullName" type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="sr-only" for="email-address">Email Address</label>
+                        <input id="email-address" name="email" type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="sr-only" for="phone-number">Phone / WhatsApp</label>
+                        <input id="phone-number" name="phone" type="tel" placeholder="Phone / WhatsApp" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="sr-only" for="needs">Tell us about your needs</label>
+                        <textarea id="needs" name="message" placeholder="Tell us about your needs..." required></textarea>
+                    </div>
+                    <button class="btn btn-accent modal-submit" type="submit">Submit Request</button>
+                    <p class="modal-status" id="modal-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
